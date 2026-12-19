@@ -1,0 +1,6 @@
+api-key.json
+viam.json
+viam-server
+.venv/
+__pycache__/
+.vscode/
